@@ -126,3 +126,9 @@ run_time,source_name,status,fetch_mode,rows_fetched,rows_added,rows_updated,expe
 2026-12-05T11:42:20.184790,open_dengue,SUCCESS,,4,0,4,,,
 2026-12-05T11:42:20.184790,wiki_dengue,PARTIAL,,72,1,71,7,6,ta
 2026-12-05T11:42:20.184790,wiki_mosquito,PARTIAL,,72,1,71,5,3,"ml, kn"
+2026-12-20T09:11:34.247566,WHO,SUCCESS,shiny,34,0,34,,,
+2026-12-20T09:11:34.247566,google_trends_dengue_fever,SUCCESS,,71,0,71,,,
+2026-12-20T09:11:34.247566,google_trends_dengue_vaccine,SUCCESS,,71,0,71,,,
+2026-12-20T09:11:34.247566,open_dengue,SUCCESS,,4,0,4,,,
+2026-12-20T09:11:34.247566,wiki_dengue,PARTIAL,,72,0,72,7,6,ta
+2026-12-20T09:11:34.247566,wiki_mosquito,PARTIAL,,72,0,72,5,3,"ml, kn"
